@@ -1,0 +1,39 @@
+---
+title: "Events"
+page-layout: article
+format:
+  html:
+    toc: false
+---
+
+## [Workshops]{.event-section-title .workshop}
+
+::: {.card .mb-4 .event-card .workshop}
+::: {.card-body}
+
+### [CITEAM Workshop 2026](../workshops/2026/index.qmd)
+
+**University of Maryland · College Park, MD** | **May 20, 2026**
+
+The CITEAM workshop is geared toward cyberinfrastructure (CI) training for the community of scientists and researchers using the new generation of Transmission Electron Microscope (TEM) instruments at UMD. This day-long workshop includes a keynote talk from Professor Ichiro Takeuchi, lectures, hands-on sessions, a microscopy suite visit, and office hours — covering end-to-end TEM data management from data collection and analysis to storing and publishing data.
+
+[View details &rarr;](../workshops/2026/index.qmd){.btn .btn-outline-primary .btn-sm}
+
+:::
+:::
+
+## [Webinars]{.event-section-title .webinar}
+
+::: {.card .mb-4 .event-card .webinar}
+::: {.card-body}
+
+### [CITEAM Webinar: From FAIR Principles to Practice — How GitHub Supports Good Research Data Management](../webinars/fair-principles-to-practice-github-supports-good-research/index.qmd)
+
+**Online (Zoom)** | **November 13, 2026, 1:00–2:00 PM ET**
+
+The FAIR Data Principles (Findable, Accessible, Interoperable, and Reusable) help make research data and related materials easier to find, access, and reuse. This introductory webinar covers the basics of FAIR and explores how GitHub can support good research data management. The session includes a hands-on exercise from GitHub Skills — no prior GitHub or programming experience is required.
+
+[Watch recording &rarr;](../webinars/fair-principles-to-practice-github-supports-good-research/index.qmd){.btn .btn-outline-primary .btn-sm}
+
+:::
+:::
