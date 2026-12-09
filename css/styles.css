@@ -117,3 +117,40 @@ body {
     color: #9ca3af;
     font-style: italic;
   }
+
+  /* CITEAM brand gradient (from logo) */
+  .event-card {
+    border: 0;
+    border-left: 4px solid;
+    border-radius: 0.5rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    transition: box-shadow 0.2s ease;
+  }
+  .event-card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  }
+  .event-card.workshop {
+    border-left-color: #4A90D9;
+  }
+  .event-card.webinar {
+    border-left-color: #2BBCB3;
+  }
+  .event-card .card-body h3 a {
+    text-decoration: none;
+    color: #111827;
+  }
+  .event-card .card-body h3 a:hover {
+    text-decoration: underline;
+  }
+  .event-section-title {
+    display: inline-block;
+    padding-bottom: 0.25rem;
+    margin-bottom: 1rem;
+    border-bottom: 3px solid;
+  }
+  .event-section-title.workshop {
+    border-bottom-color: #4A90D9;
+  }
+  .event-section-title.webinar {
+    border-bottom-color: #2BBCB3;
+  }
