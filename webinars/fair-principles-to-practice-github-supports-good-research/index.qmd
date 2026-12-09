@@ -1,0 +1,66 @@
+---
+title: "CITEAM Webinar: From FAIR Principles to Practice — How GitHub Supports Good Research Data Management"
+page-layout: article
+format:
+  html:
+    toc: false
+---
+
+::: {.workshop-meta}
+📍 Online (Zoom)\
+📅 Friday, November 13, 2026, 1:00–2:00 PM ET
+:::
+
+## Overview
+
+The FAIR Data Principles (Findable, Accessible, Interoperable, and Reusable) help make research data and related materials easier to find, access, and reuse. Join us to learn the basics of FAIR and explore how GitHub can contribute to healthy data management by helping researchers organize, document, and share their project materials.
+
+## Recording
+
+```{=html}
+<div style="margin-bottom: 2rem; border-radius: 0.5rem; overflow: hidden; border: 1px solid #e5e7eb; aspect-ratio: 16/9;">
+  <iframe
+    src="https://drive.google.com/file/d/11MXHktcyalf5-X9nW5cYSq4uSQvxuPPM/preview"
+    width="100%" height="100%" style="border: 0; display: block;"
+    allow="autoplay" allowfullscreen>
+  </iframe>
+</div>
+```
+
+## Slides
+
+```{=html}
+<div style="margin-bottom: 2rem; border-radius: 0.5rem; overflow: hidden; border: 1px solid #e5e7eb; aspect-ratio: 16/9;">
+  <iframe
+    src="https://docs.google.com/presentation/d/1ClBtTogyN_GZkH163U2fNxDiFhrNTLpo/embed?start=false&loop=false&delayms=3000"
+    width="100%" height="100%" style="border: 0; display: block;"
+    allowfullscreen>
+  </iframe>
+</div>
+```
+
+## Webinar Outline
+
+- **FAIR Data:** A brief introduction to the FAIR principles and their role in research data management.
+- **GitHub Basics:** How repositories help organize and manage research project materials.
+- **GitHub and FAIR:** How GitHub features (README, license, citation metadata, and releases) support FAIR practices, and what falls outside what GitHub can do.
+- **Hands-on Exercise:** Complete the official "Introduction to GitHub" exercise from GitHub Skills — create a branch, commit a file, and open and merge a pull request.
+- **Q&A:** Ask questions and share your thoughts.
+
+## What You Will Learn
+
+- Describe the FAIR principles and why they matter for research.
+- Create a GitHub repository, make a commit, and open a pull request.
+- Identify which FAIR practices GitHub supports well, and where other platforms are needed.
+
+## Who Should Attend
+
+Researchers, students, educators, research software and data professionals, and anyone interested in FAIR practices or getting started with GitHub, regardless of discipline. No prior GitHub or programming experience is required.
+
+## Before the Webinar
+
+Please create a free GitHub account at [github.com](https://github.com){target="_blank"} so you can participate in the hands-on exercise.
+
+## Register
+
+Registration is closed.

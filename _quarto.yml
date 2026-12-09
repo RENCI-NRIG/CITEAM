@@ -23,10 +23,8 @@ website:
     left:
       - href: index.qmd
         text: Home
-      - text: Workshops
-        menu:
-          - href: workshops/2026/index.qmd
-            text: Workshop 2026
+      - href: events/index.qmd
+        text: Events
   page-footer:
     border: true
     center: " "
